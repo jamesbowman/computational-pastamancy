@@ -22,3 +22,5 @@ https://www.printables.com/model/11151-kitchenaid-pasta-tagliatelle
 Casarecce
 https://www.thingiverse.com/thing:6418314
 
+Reginette
+https://www.thingiverse.com/thing:6443604
